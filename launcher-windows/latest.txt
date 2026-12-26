@@ -1,0 +1,8 @@
+kraymor 1
+platform launcher-windows
+version 1.0.2
+build 3
+date 23.12.2026
+run KraymorLauncher.exe
+file 31baeecb7b6028d480e4a71e06ca64a50faeae340bc3c26dfb1f1d1bd9cc7ec5 1503232 813516 x KraymorLauncher.exe
+sign cad39f1a3caa8b0e46b5d52b25f13c0328d8fdde1f6577dafa8813412bda43a0e1f020a220c76a4c82af1b54e17bd4d433268baf3fbad1daab1da256d3df4701
