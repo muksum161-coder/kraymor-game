@@ -1,0 +1,8 @@
+kraymor 1
+platform dev-windows
+version 2026123004
+build 9
+date 31.12.2026
+run KraymorDev.exe
+file 4f2b65c8d03287e1499cf721d6f7b93ac801df758cc269692668a8414d4d9d2d 3435008 2043852 x KraymorDev.exe
+sign 78903b9dd31f6cd1bdd79aefc4914b93c90290fc356af59189a44b3f20cbee7d4aeb4ede2f3d986b9478d6cc8765868a20ec8f10e96e9b0afdb836ee3792c409
